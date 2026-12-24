@@ -52,33 +52,28 @@ I enjoy transforming complex organizational processes into intuitive, scalable, 
 
 ---
 
+
 ## 💼 Enterprise Solutions & Project Experience
 
-Most enterprise SharePoint and Power Platform implementations reside within private organizational environments. Below are some of the solutions I've worked on:
+### 📋 1. Compliance, Audit & Governance Management
 
-### 🏢 Enterprise Intranet & Employee Management Systems
+Developed enterprise applications for managing organizational audits, non-conformance reports, and document change requests.
 
-- Designed and developed enterprise SharePoint Online intranet solutions for the banking sector.
-- Built employee self-service portals supporting employee records, onboarding, promotions, staff movements, and internal communications.
-- Developed custom SPFx web parts using React, TypeScript, and SharePoint REST APIs.
-- Created responsive interfaces to improve employee access to organizational information and services.
+**Key Features:**
+- Audit Management
+- Non-Conformance Reporting
+- Request for Document Change
+- Multi-level approval workflows
 
-### 📋 Compliance, Audit & Governance Management
+**Key Technologies:** SharePoint · SPFx · Power Automate · JavaScript
 
-- Developed an integrated suite of business applications covering:
-  - Audit Management
-  - Non-Conformance Reporting
-  - Request for Document Change
-- Implemented multi-level approval workflows using SharePoint and Power Automate.
-- Designed approval processes involving Staff → Department Head → Management → CEO.
-- Implemented role-based access and workflow tracking to support organizational governance.
+![Non-Conformance Dashboard](assets/projects/nc_dashboard.jpg)
 
-### 💳 Fintech & Business Process Applications
+![Non-Conformance Management](assets/projects/nc_report.jpg)
 
-- Developed responsive React.js applications for fintech and financial services.
-- Built transaction reconciliation dashboards and interactive data tables.
-- Implemented business workflows and customer-facing booking interfaces.
-- Focused on usability, maintainability, and reliable data interactions.
+![Audit Management](assets/projects/aud_report.jpg)
+
+![RDC](assets/projects/rdc_report.jpg)
 
 ---
 
